@@ -1,0 +1,19 @@
+#include "windows.h"
+
+// 简单的菜单定义
+1 MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "E&xit", 1
+    END
+    POPUP "&Tools"
+    BEGIN
+        MENUITEM "&Full Screen Screenshot\tCtrl+Alt+A", 2
+        MENUITEM "&Region Screenshot\tCtrl+Alt+S", 3
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About", 4
+    END
+END
